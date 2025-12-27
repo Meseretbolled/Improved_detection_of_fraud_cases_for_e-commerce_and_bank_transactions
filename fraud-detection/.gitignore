@@ -1,0 +1,17 @@
+# Ignore data folders and large artifacts
+data/
+# Notebook checkpoints
+**/.ipynb_checkpoints/
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Environments
+.env
+.venv
+# Logs
+logs/
+# OS files
+.DS_Store
+Thumbs.db
